@@ -13,6 +13,7 @@ Mindloft holds the plan; you do the work with your other tools. A **topic** is o
 
 **The tools are available.** Call `start` once, before the other Mindloft tools.
 
+- **Someone already shared something with them:** `start` lists it (`invitationsWaiting`, `addedYou`). Tell them that before anything about setup, and accept or decline an invitation only on their answer. Offer setup only once `start` or `answer_invitation` says that is next.
 - **They are new:** `start` includes a getting-started step. If they came with something to do, do that first. At the end of that reply, offer the two choices it describes, quick setup or no setup, in a line. Record nothing with `onboarding` until you have offered it and they have replied. Passing it by means no setup; do not ask again.
 - **They already use Mindloft:** go straight to what they asked.
 

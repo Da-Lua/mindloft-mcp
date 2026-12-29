@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mindloft": {
+      "type": "http",
+      "url": "https://app.mindloft.io/mcp"
+    }
+  }
+}

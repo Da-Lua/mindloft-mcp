@@ -1,0 +1,23 @@
+{
+  "name": "mindloft",
+  "displayName": "Mindloft",
+  "version": "1.0.0",
+  "description": "Plan trips, home projects, big purchases and family life with Claude, and keep the plan in Mindloft, where you and the people you share it with can pick it up again.",
+  "author": {
+    "name": "Mindloft",
+    "email": "support@mindloft.io",
+    "url": "https://mindloft.io"
+  },
+  "homepage": "https://mindloft.io/help",
+  "repository": "https://github.com/Da-Lua/mindloft-mcp",
+  "license": "MIT",
+  "keywords": [
+    "planning",
+    "family",
+    "travel",
+    "home",
+    "projects",
+    "collaboration"
+  ],
+  "privacyPolicyUrl": "https://app.mindloft.io/privacy"
+}

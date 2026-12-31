@@ -2,7 +2,7 @@
   "name": "mindloft",
   "displayName": "Mindloft",
   "version": "1.0.0",
-  "description": "Plan trips, home projects, big purchases and family life with Claude, and keep the plan in Mindloft, where you and the people you share it with can pick it up again.",
+  "description": "Plan together, even when everyone uses a different AI. Claude and the AI assistants of your family or team share the same plans in Mindloft, so each one picks up where the others left off.",
   "author": {
     "name": "Mindloft",
     "email": "support@mindloft.io",
@@ -17,7 +17,8 @@
     "travel",
     "home",
     "projects",
-    "collaboration"
+    "collaboration",
+    "sharing"
   ],
   "privacyPolicyUrl": "https://app.mindloft.io/privacy"
 }

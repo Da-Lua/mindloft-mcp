@@ -1,8 +1,17 @@
 # Mindloft for Claude
 
-Plan trips, home projects, big purchases and family life with Claude, and keep the plan somewhere you, your people and everyone's AI can pick it up again.
+Plan together, even when everyone uses a different AI. Your Claude and the AI assistants of your family or team share the same plans, so each one picks up where the others left off.
 
-[Mindloft](https://mindloft.io) keeps ongoing plans as **topics**, with their decisions, dates and next steps. It also keeps **details**: things you choose to reuse, such as "we need connecting rooms". This plugin connects Claude to Mindloft and teaches it how to use it well.
+[Mindloft](https://mindloft.io) keeps ongoing plans as **topics**, with their decisions, dates and next steps. You use Claude, your partner or teammate uses the assistant they like, and everyone's assistant works from the same topics. This plugin connects Claude to Mindloft and teaches it how to use it well.
+
+## Working with other people's assistants
+
+- **Share one plan, or a whole space**, with family or a team. Each person connects their own AI app.
+- **Put a question to someone.** Their assistant can bring it to them and record the answer.
+- **Hand off work.** Leave a job on a plan for another person's assistant to pick up.
+- **Catch up.** See who changed what, through which assistant, and what is waiting on you.
+
+It works just as well on your own, from one conversation to the next. Mindloft also keeps **details**: things you choose to reuse, such as "we need connecting rooms".
 
 ## Get started
 
@@ -16,7 +25,9 @@ You need a Mindloft account. You can create one when you sign in, and [plans are
 
 - "Help me plan our summer trip."
 - "I'm building shelves in the garage this month. The wall is concrete block and I only have a hammer drill. What should I do first?"
-- "What's waiting on me in Mindloft?"
+- "Ask my partner which of these two cabins they prefer."
+- "Share the lake trip with my sister so she can add ideas."
+- "What's changed on our shared plans, and what's waiting on me?"
 - "We want a hotel with a pool on every trip. Keep that for next time."
 
 ## What is in the plugin
